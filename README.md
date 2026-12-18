@@ -1,15 +1,3 @@
-# Kábelnapló – egyszerű GitHub JSON-szinkron
-
-Nem kell adatbázis, Supabase, szerver vagy külön tárhelyszolgáltatás.
-A meglévő GitHub Pages alkalmazás egy második, PRIVÁT repository
-`kabelnaplo.json` fájlját olvassa és frissíti. A kód és az adatok elválnak.
-
-## 1. Mentsd el az eddigi adatokat
-
-A korábbi programban: **Exportálás → JSON – teljes mentés**.
-Az új verzió ugyanazt a helyi adatformátumot használja, ezért ugyanazon a
-böngészőn és webcímen a meglévő soroknak meg kell maradniuk. Másik címen
-importálhatod a korábbi JSON-t.
 
 ## 5. Kösd össze a két eszközt
 
@@ -20,14 +8,6 @@ importálhatod a korábbi JSON-t.
 4. Kapcsolódj, és várd meg a „Szinkronizálva” állapotot.
 5. A telefonon nyisd meg ugyanazt a GitHub Pages címet, és add meg ugyanazt
    a privát repositoryt és a hozzá tartozó tokent. A JSON letöltődik.
-
-A token alapértelmezésben csak a böngészőlap munkamenetében marad.
-Saját, képernyőzárral védett eszközödön opcionálisan bejelölheted a
-megjegyzést, így új megnyitáskor is automatikusan szinkronizál. Ekkor a token
-a böngésző helyi tárhelyén marad, és az azonos webes eredetről futó kód
-hozzáférhet; ezt a kockázatot szűk jogosultsággal, lejárattal és külön
-adattárolóval csökkentjük. Más eszközön ne jelöld be. A token lejártakor
-csatlakozz új tokennel; az adatok megmaradnak.
 
 ## 6. Működés és biztonsági mentés
 
@@ -52,14 +32,3 @@ csatlakozz új tokennel; az adatok megmaradnak.
   független mentést is. A repository törlése, böngészőadatok törlése vagy
   szinkron előtti készülékhiba esetén nem garantálható minden adat megőrzése.
 - A fiókról leválasztás a távoli fájlt és a helyi kábelnaplót nem törli.
-
-A fájl nem tartalmazza a GitHub-tokent: csak a kábelnapló sorait.
-
-## Fejlesztői teszt
-
-`node tests/sync.test.cjs` (Node.js 20+): szimulált GitHub API-val tesztelt
-feltöltés, letöltés, offline mentés, ütközések, SHA-konfliktus, érvénytelen
-JSON, nyilvános repository tiltása és lejárt token kezelése. Valódi GitHub
-repositoryn és fizikai mobiltelefonon is végezz próbaszinkront egy mintasorral.
-
-Ez az alkalmazás kábelnyilvántartás, nem villamos tervezőprogram.
