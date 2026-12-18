@@ -19,14 +19,6 @@ Az áramkör- és anyagösszesítő automatikusan készül a megadott sorokból.
 Az alkalmazás üres listával indul. A mintasorok opcionálisan tölthetők be,
 és nem minősülnek méretezett villamos tervnek.
 
-## GitHub Pages
-
-1. Hozz létre egy repositoryt GitHubon (pl. `kabelnaplo`).
-2. Töltsd fel az `index.html` és a `README.md` fájlt a repository gyökerébe.
-3. A repository **Settings → Pages** részében válaszd a **Deploy from a branch**
-   forrást, majd a `main` ágat és a `/ (root)` mappát. Mentsd.
-4. A GitHub Pages által megadott címen megnyitható az alkalmazás.
-
 ## Adatok és mentés
 
 - A sorok automatikusan a böngésző localStorage tárhelyére kerülnek.
